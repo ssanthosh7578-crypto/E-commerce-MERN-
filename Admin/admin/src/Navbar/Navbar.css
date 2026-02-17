@@ -1,0 +1,68 @@
+.navbar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #0f172a; /* dark admin theme */
+  color: white;
+}
+
+/* Top logo section */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Navigation links */
+.nav-links {
+  flex: 1;
+  padding: 20px 0;
+}
+
+.nav-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.nav-links li:hover {
+  background-color: #1e293b;
+  color: #38bdf8; /* blue highlight */
+}
+
+/* Outlet content (right side content) */
+.navbar > .outlet,
+.outlet {
+  flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+  }
+
+  .nav-links li {
+    text-align: center;
+  }
+}

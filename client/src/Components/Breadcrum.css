@@ -1,0 +1,41 @@
+.breadcrum {
+  padding: 15px 0;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.breadcrum h4 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  font-weight: 500;
+  gap: 6px;
+}
+
+.breadcrum span {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.breadcrum span:hover {
+  color: #ff4141;
+}
+
+.breadcrum-arrow {
+  width: 10px;
+  height: 10px;
+  object-fit: contain;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .breadcrum {
+    font-size: 12px;
+  }
+
+  .breadcrum-arrow {
+    width: 8px;
+    height: 8px;
+  }
+}

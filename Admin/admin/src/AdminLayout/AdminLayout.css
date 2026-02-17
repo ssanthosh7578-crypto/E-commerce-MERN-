@@ -1,0 +1,19 @@
+.admin-layout{
+  display:flex;
+  min-height:100vh;
+}
+.admin-main{
+  margin-left:240px; /* space for sidebar */
+  flex:1;
+  background:#f1f5f9;
+  padding:28px;
+  box-sizing:border-box;
+}
+.main-inner{
+  max-width:1200px;
+  margin:0 auto;
+}
+
+@media (max-width:800px){
+  .admin-main{margin-left:0;padding:16px}
+}

@@ -1,0 +1,35 @@
+.home-container {
+  padding: 20px;
+  
+  margin-left: 65px;
+}
+
+.home-products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.head{
+    color: rgb(236, 38, 38);
+    font-size: 24px;
+    font-weight: 500;
+
+}
+/* Responsive */
+@media (max-width: 1024px) {
+  .home-products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .home-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .home-products {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
